@@ -1,22 +1,28 @@
-# vite-plus-starter
+# Hive TypeScript Sprint
 
-A starter for creating a Vite Plus project.
+This repository is for the TypeScript Sprint at Hive. It uses [Vite+](https://viteplus.dev/) for project tooling and [OXC](https://oxc.rs/) for linting and formatting.
 
 ## Development
 
-- Install dependencies:
+Install dependencies:
 
 ```bash
 vp install
 ```
 
-- Run the unit tests:
+Run checks:
+
+```bash
+vp check
+```
+
+Run tests:
 
 ```bash
 vp test
 ```
 
-- Build the library:
+Build the package:
 
 ```bash
 vp pack
