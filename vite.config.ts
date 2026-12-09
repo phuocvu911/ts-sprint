@@ -1,8 +1,8 @@
-import { defineConfig } from "vite-plus"
+import { defineConfig } from 'vite-plus'
 
 export default defineConfig({
   staged: {
-    "*": "vp check --fix",
+    '*': 'vp check --fix',
   },
   pack: {
     deps: {
@@ -12,7 +12,7 @@ export default defineConfig({
       resolveDepSubpath: true,
     },
     dts: {
-      generator: "tsrs",
+      generator: 'tsrs',
     },
     exports: true,
   },
@@ -24,5 +24,6 @@ export default defineConfig({
   },
   fmt: {
     semi: false,
+    singleQuote: true,
   },
 })
