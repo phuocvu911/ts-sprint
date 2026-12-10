@@ -1,5 +1,3 @@
-function hello(name: string): string {
-  return `Hello ${name}!`
-}
-
-console.log(hello('Hoang'))
+let fuelLevel: number
+let enginesActive: boolean
+const spaceshipName: string = 'WolfOfOlars'

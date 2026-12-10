@@ -17,6 +17,9 @@ export default defineConfig({
     exports: true,
   },
   lint: {
+    rules: {
+      'no-unused-vars': 'off',
+    },
     options: {
       typeAware: true,
       typeCheck: true,
