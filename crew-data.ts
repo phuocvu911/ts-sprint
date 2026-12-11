@@ -4,7 +4,7 @@ interface crewMember {
     id: number
 }
 
-let crewMember1: crewMember = {
+const crewMember1: crewMember = {
     name: 'Hoang',
     role: 'CEO',
     id: 10000001,
