@@ -1,32 +1,33 @@
 import { defineConfig } from 'vite-plus'
 
 export default defineConfig({
-  staged: {
-    '*': 'vp check --fix',
-  },
-  pack: {
-    deps: {
-      // tsdown <0.23 compatibility: resolve external dependency subpaths.
-      // Remove to preserve subpath imports as written (the new default).
-      // https://tsdown.dev/options/dependencies#deps-resolvedepsubpath
-      resolveDepSubpath: true,
+    staged: {
+        '*': 'vp check --fix',
     },
-    dts: {
-      generator: 'tsrs',
+    pack: {
+        deps: {
+            // tsdown <0.23 compatibility: resolve external dependency subpaths.
+            // Remove to preserve subpath imports as written (the new default).
+            // https://tsdown.dev/options/dependencies#deps-resolvedepsubpath
+            resolveDepSubpath: true,
+        },
+        dts: {
+            generator: 'tsrs',
+        },
+        exports: true,
     },
-    exports: true,
-  },
-  lint: {
-    rules: {
-      'no-unused-vars': 'off',
+    lint: {
+        rules: {
+            'no-unused-vars': 'off',
+        },
+        options: {
+            typeAware: true,
+            typeCheck: true,
+        },
     },
-    options: {
-      typeAware: true,
-      typeCheck: true,
+    fmt: {
+        semi: false,
+        singleQuote: true,
+        tabWidth: 4,
     },
-  },
-  fmt: {
-    semi: false,
-    singleQuote: true,
-  },
 })
