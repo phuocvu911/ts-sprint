@@ -8,20 +8,20 @@ type Destination = {
 } & Timestamp
 
 type WarpDrive = {
-    warpFactor: string
+    warpFactor: number
 } & Timestamp
 
 type NavigationCommand = Destination | WarpDrive
 
-let destination: Destination = {
+const destination: Destination = {
     planetName: 'Earth',
     sector: 'plant',
     timestamp: new Date(),
 }
 
-let warpDrive: WarpDrive = {
-    warpFactor: 'escape enemy',
+const warpDrive: WarpDrive = {
+    warpFactor: 5,
     timestamp: new Date(),
 }
 
-let navigationCommand: NavigationCommand = warpDrive
+const navigationCommand: NavigationCommand = warpDrive
