@@ -8,9 +8,9 @@ type Thrusters = {
     right: Thruster
     main: Thruster
 }
-const left: Thruster = { name: 'day la Left', powerLevel: 0 }
-const right: Thruster = { name: 'day la Right', powerLevel: 0 }
-const main: Thruster = { name: 'day la Main', powerLevel: 0 }
+let left: Thruster = { name: 'day la Left', powerLevel: 0 }
+let right: Thruster = { name: 'day la Right', powerLevel: 0 }
+let main: Thruster = { name: 'day la Main', powerLevel: 0 }
 let thrusters: Thrusters = {
     left: left,
     right: right,
@@ -35,3 +35,5 @@ function setThrusterPower(thruster: string, powerLevel: number): string {
     // Return the status report
     return `${thrusters[thruster].name}: ${powerLevel}% output`
 }
+
+console.log(thrusters)
