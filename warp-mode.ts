@@ -1,2 +1,2 @@
-type WarpDriveMode = 'stanby' | 'engage' | 'emergency'
-let currentMode: WarpDriveMode = 'stanby'
+type WarpDriveMode = 'standby' | 'engage' | 'emergency'
+let currentMode: WarpDriveMode = 'standby'
