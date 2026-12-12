@@ -23,7 +23,7 @@ function setThrusterPower(thruster: string, powerLevel: number): string {
     }
 
     // TODO: Check if the power level is valid
-    if (powerLevel < 0 || powerLevel > 100) {
+    if (!Number.isFinite(powerLevel) || powerLevel < 0 || powerLevel > 100) {
         throw new Error('Power level out of acceptable range (0-100)')
     }
 
