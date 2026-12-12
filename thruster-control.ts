@@ -8,13 +8,11 @@ type Thrusters = {
     right: Thruster
     main: Thruster
 }
-let left: Thruster = { name: 'day la Left', powerLevel: 0 }
-let right: Thruster = { name: 'day la Right', powerLevel: 0 }
-let main: Thruster = { name: 'day la Main', powerLevel: 0 }
+
 let thrusters: Thrusters = {
-    left: left,
-    right: right,
-    main: main,
+    left: { name: 'day la Left', powerLevel: 0 },
+    right: { name: 'day la Right', powerLevel: 0 },
+    main: { name: 'day la Main', powerLevel: 0 },
 }
 
 //  TODO: Add function parameter and return types
