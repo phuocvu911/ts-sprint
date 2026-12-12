@@ -29,5 +29,6 @@ export default defineConfig({
         semi: false,
         singleQuote: true,
         tabWidth: 4,
+        printWidth: 200,
     },
 })
