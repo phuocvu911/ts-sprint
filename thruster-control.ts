@@ -15,17 +15,12 @@ const thrusters: Thrusters = {
     main: { name: 'day la Main', powerLevel: 0 },
 }
 
-export function setThrusterPower(thruster: string, powerLevel: number): string {
-    if (thruster !== 'main' && thruster !== 'left' && thruster !== 'right') {
+function setThrusterPower(thruster: 'left' | 'main' | 'right', powerLevel: number): string {
+    if (!(thruster in thrusters)) {
         throw new Error(`Invalid thruster designation: ${thruster}`)
     }
 
-    if (
-        typeof powerLevel !== 'number' ||
-        !Number.isFinite(powerLevel) ||
-        powerLevel < 0 ||
-        powerLevel > 100
-    ) {
+    if (!Number.isFinite(powerLevel) || powerLevel < 0 || powerLevel > 100) {
         throw new Error('Power level out of acceptable range (0-100)')
     }
 
