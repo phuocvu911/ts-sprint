@@ -1,7 +1,4 @@
-type Sensor = { type: 'sensor'; status: string }
-type Motor = { type: 'motor'; speed: number }
-
-type Component = string | number | Sensor | Motor
+type Component = string | number | { type: 'sensor'; status: string } | { type: 'motor'; speed: number }
 
 function getComponentInfo(component: Component): string {
     if (typeof component === 'string') {
