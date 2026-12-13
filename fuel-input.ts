@@ -12,7 +12,7 @@ const message = document.getElementById('message') as HTMLParagraphElement
 
 form.addEventListener('submit', (event: SubmitEvent) => {
     event.preventDefault()
-    const data = Number(fuelInput.value)
+    const data = fuelInput.valueAsNumber // better than Number(fuelInput.value) since empty str will be convert to 0.
     if (Number.isNaN(data) || data < 0 || data > 100) {
         message.textContent = 'Invalid fuel input. Please enter a number between 0 and 100.'
     } else {
