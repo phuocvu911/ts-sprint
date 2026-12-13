@@ -1,3 +1,3 @@
-function swap<T, K>(a: T, b: K): [K, T] {
+function swap<T>(a: T, b: T): [T, T] {
     return [b, a]
 }
