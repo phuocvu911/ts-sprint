@@ -6,7 +6,7 @@
 <p id="message"></p>
 */
 const form = document.getElementById('fuelForm') as HTMLFormElement
-const fuelInput = document.getElementById('fuelForm') as HTMLInputElement
+const fuelInput = document.getElementById('fuelInput') as HTMLInputElement
 const message = document.getElementById('message') as HTMLParagraphElement
 // const button = document.getElementById('submitFuel') as HTMLButtonElement
 
