@@ -1,6 +1,9 @@
 import type { EngineSystem } from './types.ts'
 export class Engines implements EngineSystem {
-    constructor(public powerLevel: number) {}
+    powerLevel: number
+    constructor(powerLevel: number) {
+        this.powerLevel = powerLevel
+    }
 
     setPower(powerLevel: number): void {
         this.powerLevel = powerLevel
