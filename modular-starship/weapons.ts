@@ -6,7 +6,7 @@ class Weapons implements WeaponSystem {
         this.target = target
     }
 
-    lockTarget(target: string | null): void {
+    lockTarget(target: string): void {
         this.target = target
         console.log('Target locked:', this.target)
     }

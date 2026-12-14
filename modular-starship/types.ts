@@ -12,5 +12,5 @@ export interface EngineSystem {
 
 export interface WeaponSystem {
     target: string | null
-    lockTarget(target: string | null): void
+    lockTarget(target: string): void
 }
