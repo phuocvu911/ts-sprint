@@ -23,8 +23,8 @@ class Engine extends System {
     }
 
     increasePower(): void {
-        this.powerOutput += 10
         console.log('Increasing engine power! Current output: ' + this.powerOutput)
+        this.powerOutput += 10
     }
 
     getEngineEfficiency(): number {
