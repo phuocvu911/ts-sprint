@@ -7,8 +7,10 @@ export interface NavSystem {
 
 export interface EngineSystem {
     powerLevel: number
+    setPower(powerLevel: number): void
 }
 
 export interface WeaponSystem {
     target: string | null
+    lockTarget(target: string | null): void
 }
