@@ -1,4 +1,4 @@
-import type { NavSystem } from './types.ts'
+import type { NavSystem } from "./types.ts"
 
 export class Navigation implements NavSystem {
     x: number
@@ -15,6 +15,6 @@ export class Navigation implements NavSystem {
         this.x = x
         this.y = y
         this.z = z
-        console.log('Course set to:', this.x, this.y, this.z)
+        console.log("Course set to:", this.x, this.y, this.z)
     }
 }

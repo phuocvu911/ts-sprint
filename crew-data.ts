@@ -5,7 +5,7 @@ interface CrewMember {
 }
 
 const crewMember1: CrewMember = {
-    name: 'Hoang',
-    role: 'CEO',
+    name: "Hoang",
+    role: "CEO",
     id: 10000001,
 }

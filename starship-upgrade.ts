@@ -7,8 +7,8 @@ class System {
     }
 
     activate(): void {
-        console.log(this.name + ' system activated!')
-        this.status = 'active'
+        console.log(this.name + " system activated!")
+        this.status = "active"
     }
 }
 
@@ -23,7 +23,7 @@ class Engine extends System {
     }
 
     increasePower(): void {
-        console.log('Increasing engine power! Current output: ' + this.powerOutput)
+        console.log("Increasing engine power! Current output: " + this.powerOutput)
         this.powerOutput += 10
     }
 
@@ -46,7 +46,7 @@ class Shield extends System {
     }
 
     engageShields(): void {
-        console.log('Shields engaged! Capacity: ' + this.capacity)
+        console.log("Shields engaged! Capacity: " + this.capacity)
     }
 }
 
@@ -60,14 +60,14 @@ class SuperShield extends Shield {
     }
 }
 
-const engine = new Engine('Main Engine', 'standby', 100, 0.8)
+const engine = new Engine("Main Engine", "standby", 100, 0.8)
 engine.activate()
 engine.increasePower()
 
-const shield = new Shield('Deflector Shield', 'inactive', 500, 3.14)
+const shield = new Shield("Deflector Shield", "inactive", 500, 3.14)
 shield.activate()
 shield.engageShields()
 
-const ss = new SuperShield('danny', 'inactive', 700, 2)
+const ss = new SuperShield("danny", "inactive", 700, 2)
 ss.activate()
 ss.logShieldFrequency()

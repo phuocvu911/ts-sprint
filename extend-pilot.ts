@@ -8,7 +8,7 @@ interface Pilot extends CrewMember {
 }
 
 const pilot1: Pilot = {
-    name: 'Test',
+    name: "Test",
     id: 2,
-    licenseNumber: 'test',
+    licenseNumber: "test",
 }

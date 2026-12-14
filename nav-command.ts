@@ -14,8 +14,8 @@ type WarpDrive = {
 type NavigationCommand = Destination | WarpDrive
 
 const destination: Destination = {
-    planetName: 'Earth',
-    sector: 'plant',
+    planetName: "Earth",
+    sector: "plant",
     timestamp: new Date(),
 }
 

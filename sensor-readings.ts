@@ -5,12 +5,12 @@ interface Sensor {
 }
 
 const sensorReading1: Sensor = {
-    type: 'temperature',
+    type: "temperature",
     value: 25,
     isCritical: false,
 }
 
 const sensorReading2: Sensor = {
-    type: 'radiation',
+    type: "radiation",
     value: 150,
 }

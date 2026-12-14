@@ -10,18 +10,18 @@ type Thrusters = {
 }
 
 const thrusters: Thrusters = {
-    left: { name: 'day la Left', powerLevel: 0 },
-    right: { name: 'day la Right', powerLevel: 0 },
-    main: { name: 'day la Main', powerLevel: 0 },
+    left: { name: "day la Left", powerLevel: 0 },
+    right: { name: "day la Right", powerLevel: 0 },
+    main: { name: "day la Main", powerLevel: 0 },
 }
 
-function setThrusterPower(thruster: 'left' | 'main' | 'right', powerLevel: number): string {
+function setThrusterPower(thruster: "left" | "main" | "right", powerLevel: number): string {
     if (!(thruster in thrusters)) {
         throw new Error(`Invalid thruster designation: ${thruster}`)
     }
 
     if (!Number.isFinite(powerLevel) || powerLevel < 0 || powerLevel > 100) {
-        throw new Error('Power level out of acceptable range (0-100)')
+        throw new Error("Power level out of acceptable range (0-100)")
     }
 
     thrusters[thruster].powerLevel = powerLevel
