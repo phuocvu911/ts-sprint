@@ -1,6 +1,6 @@
 import type { WeaponSystem } from './types.ts'
 
-class Weapons implements WeaponSystem {
+export class Weapons implements WeaponSystem {
     target: string | null
     constructor(target: string | null) {
         this.target = target
@@ -10,7 +10,7 @@ class Weapons implements WeaponSystem {
         this.target = target
         console.log('Target locked:', this.target)
     }
-    fire() {
+    fire(): void {
         console.log('Fire!')
     }
 }
