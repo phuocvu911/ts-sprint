@@ -26,6 +26,14 @@ class Engine extends System {
         this.powerOutput += 10
         console.log('Increasing engine power! Current output: ' + this.powerOutput)
     }
+
+    getEngineEfficiency(): number {
+        return this.engineEfficiency
+    }
+
+    setEngineEfficiency(input: number): void {
+        this.engineEfficiency = input
+    }
 }
 
 class Shield extends System {
