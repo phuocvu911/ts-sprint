@@ -15,8 +15,8 @@ const navData: NavigationData = {
 }
 
 const logSmry: LogSummary = {
-    timestamp: 11221133,
-    coordinates: [1, 2, 3],
+    timestamp: 1122113,
+    coordinates: [1, 2, 4],
     speed: 67,
     event: 'sliding',
 }
